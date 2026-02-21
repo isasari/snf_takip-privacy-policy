@@ -70,7 +70,7 @@ Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişiklikler olduğund
 
 ### 9. İletişim
 
-Gizlilik ile ilgili sorularınız için: **[E-posta adresiniz]**
+Gizlilik ile ilgili sorularınız için: **[isasari@gmail.com]**
 
 ---
 
@@ -135,4 +135,5 @@ We may update this policy from time to time. Significant changes will be notifie
 
 ### 9. Contact Us
 
-For privacy-related questions: **[Your Email Address]**
+For privacy-related questions: **[isasari@gmail.com]**
+
