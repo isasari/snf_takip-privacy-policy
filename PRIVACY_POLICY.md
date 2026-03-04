@@ -1,139 +1,65 @@
-# Gizlilik Politikası / Privacy Policy
+# Privacy Policy
 
-**Son Güncelleme / Last Updated:** 21 Şubat 2026 / February 21, 2026
+Last updated: March 4, 2026
 
-**Uygulama Adı / App Name:** Sınıf Takip  
-**Paket Adı / Package Name:** `snf_takip`  
-**Geliştirici / Developer:** [İsa SARI]  
-**İletişim / Contact:** [isasari@gmail.com]
+App name: Sinif Takip  
+Application ID: `com.isaen.siniftakip`  
+Developer contact: `isasari@gmail.com`
 
----
+## 1) Overview
 
-## Türkçe
+Sinif Takip is an education/class management app for teachers.
 
-### 1. Giriş
+The app does not operate a backend account system and does not upload student records to developer-owned servers.
 
-Sınıf Takip uygulamasını kullandığınız için teşekkür ederiz. Bu Gizlilik Politikası, kişisel verilerinizi nasıl topladığımızı, kullandığımızı ve koruduğumuzu açıklamaktadır.
+## 2) Data the app stores on device
 
-### 2. Toplanan Veriler
+The app stores data locally on your device (SQLite / SharedPreferences), such as:
 
-**Sınıf Takip, hiçbir kişisel veriyi sunucularımıza veya üçüncü taraflara göndermez.**
+- Student names and class data
+- Exam, homework, and attendance records
+- App configuration and preferences
 
-Uygulama yalnızca aşağıdaki verileri **cihazınızda yerel olarak** saklar:
+## 3) Camera and file processing
 
-| Veri Türü | Amaç | Depolama |
-|-----------|-------|----------|
-| Öğrenci isimleri ve bilgileri | Sınıf takibi | Yalnızca cihaz (SQLite) |
-| Sınav ve ödev notları | Not takibi | Yalnızca cihaz (SQLite) |
-| Yoklama kayıtları | Devam takibi | Yalnızca cihaz (SQLite) |
-| Uygulama ayarları | Kullanıcı tercihleri | Yalnızca cihaz (SharedPreferences) |
-| Optik form görüntüleri | ML metin tanıma | Yalnızca geçici işleme, saklanmaz |
+The app can use camera-based scanning features (OCR/document scanning) when the user chooses those features.
 
-### 3. İzinler ve Kullanım Amaçları
+- Camera permission is requested only for scanning flows.
+- Imported/exported files (for example backup, PDF, Excel) are user-initiated actions.
+- Shared/exported files are sent only to apps explicitly selected by the user through Android share sheet.
 
-Uygulamamız aşağıdaki cihaz izinlerini talep edebilir:
+## 4) Network usage
 
-| İzin | Neden Gerekli |
-|------|---------------|
-| **Kamera** | Optik form taraması ve belge tarama özelliği için |
-| **Depolama (Okuma)** | Excel/PDF dosyalarını içe aktarmak için |
-| **Depolama (Yazma)** | Raporları ve yedek dosyaları dışa aktarmak için |
-| **Bildirimler** | Ders programı hatırlatıcıları için (isteğe bağlı) |
+The app may fetch non-personal public calendar/reference data from:
 
-> **Not:** Kamera veya depolama izinleri verilmese dahi uygulamanın temel özellikleri çalışmaya devam eder.
+- `https://raw.githubusercontent.com/isaen/diyanet-data/main/religious_days.json`
 
-### 4. Üçüncü Taraf Hizmetler
+The app does not send student names, grades, attendance, or similar educational records to that endpoint.
 
-Uygulama şu hizmetleri kullanmaktadır:
+## 5) Permissions currently declared in Android release manifest
 
-- **Google ML Kit (Text Recognition):** Optik form taramasında metin tanıma için. Görüntü işleme cihaz üzerinde gerçekleşir; Google'a veri gönderilmez.
-- **Diyanet API (namaz vakitleri):** Yalnızca namaz vakti bilgisini çekerek işler; kişisel veri göndermez.
+- `android.permission.CAMERA`
+- `android.permission.INTERNET`
 
-### 5. Veri Güvenliği
+Legacy storage/audio permissions are explicitly removed in manifest merge.
 
-- Tüm veriler şifreli SQLite veritabanında cihazınızda saklanır.
-- Yedekleme dosyaları yalnızca siz talep ettiğinizde oluşturulur ve cihazınıza kaydedilir.
-- Uygulama hiçbir analitik veya reklam SDK'sı içermez.
+## 6) Third-party SDKs/libraries
 
-### 6. Çocukların Gizliliği
+The app uses common mobile libraries (for example camera, OCR, file picker, printing, sharing, local database).  
+No advertising SDK is integrated.  
+No in-app analytics SDK is integrated.
 
-Bu uygulama öğretmenler tarafından kullanılmak üzere tasarlanmıştır. Öğrenci verileri yalnızca cihazda saklanır ve kayıt edilen öğrenciler 13 yaş altı olsa dahi bu veriler dışarıya aktarılmaz.
+## 7) Data security
 
-### 7. Haklarınız
+- App data is stored locally on the device.
+- Data transmission performed by the app (public JSON fetch) uses HTTPS.
+- You can remove local data by uninstalling the app or replacing data with restore flows.
 
-- Uygulamayı kaldırarak tüm yerel verileri silebilirsiniz.
-- Uygulama içindeki "Yedek Al / Geri Yükle" özelliğiyle verilerinizi taşıyabilirsiniz.
+## 8) Children
 
-### 8. Değişiklikler
+The app is intended for teacher use.  
+Any student-related information entered into the app is controlled by the teacher/user on their own device.
 
-Bu politikayı zaman zaman güncelleyebiliriz. Önemli değişiklikler olduğunda uygulama içinden bildirim yapılacaktır.
+## 9) Contact
 
-### 9. İletişim
-
-Gizlilik ile ilgili sorularınız için: **[isasari@gmail.com]**
-
----
-
-## English
-
-### 1. Introduction
-
-Thank you for using Sınıf Takip (Class Tracker). This Privacy Policy explains how we handle your information.
-
-### 2. Data Collection
-
-**Sınıf Takip does NOT send any personal data to our servers or any third parties.**
-
-The app stores the following data **locally on your device only:**
-
-| Data Type | Purpose | Storage |
-|-----------|---------|---------|
-| Student names and information | Class management | Device only (SQLite) |
-| Exam and homework grades | Grade tracking | Device only (SQLite) |
-| Attendance records | Attendance tracking | Device only (SQLite) |
-| App settings | User preferences | Device only (SharedPreferences) |
-| Optical form images | ML text recognition | Temporary processing only, not stored |
-
-### 3. Permissions and Their Purpose
-
-The app may request the following device permissions:
-
-| Permission | Why It's Needed |
-|-----------|----------------|
-| **Camera** | For scanning optical forms and documents |
-| **Storage (Read)** | To import Excel/PDF files |
-| **Storage (Write)** | To export reports and backup files |
-| **Notifications** | For class schedule reminders (optional) |
-
-> **Note:** Core app features work even if camera or storage permissions are denied.
-
-### 4. Third-Party Services
-
-The app uses the following services:
-
-- **Google ML Kit (Text Recognition):** For recognizing text in optical forms. All image processing happens on-device; no data is sent to Google.
-- **Diyanet API (Prayer times):** Only fetches prayer time data; no personal data is transmitted.
-
-### 5. Data Security
-
-- All data is stored in an SQLite database on your device.
-- Backup files are only created when you explicitly request them and are saved to your device.
-- The app contains no analytics or advertising SDKs.
-
-### 6. Children's Privacy
-
-This app is designed for use by teachers. Student data is stored only on-device and is never transmitted externally, even if recorded students are under 13 years of age.
-
-### 7. Your Rights
-
-- You can delete all local data by uninstalling the app.
-- You can transfer your data using the in-app "Backup / Restore" feature.
-
-### 8. Changes to This Policy
-
-We may update this policy from time to time. Significant changes will be notified within the app.
-
-### 9. Contact Us
-
-For privacy-related questions: **[isasari@gmail.com]**
-
+For privacy questions: `isasari@gmail.com`
